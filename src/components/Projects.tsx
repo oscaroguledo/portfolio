@@ -10,7 +10,7 @@ interface Project {
 const projectDefinitions: Project[] = [
   {
     name: 'esp32-pir-intruder-alarm',
-    description: 'An ESP32 intruder alarm simulated in Wokwi, wiring a PIR motion sensor, an arm/disarm slide switch, red and green status LEDs, and a piezo buzzer. A three-state machine (DISARMED, ARMED, ALARM) runs in a single non-blocking loop driven by millis(): the switch arms and disarms from any state, motion while armed latches the alarm, the red LED blinks at 4 Hz, and the buzzer plays a 900/1300 Hz two-tone siren that only retriggers tone() when the note changes. Every state transition is timestamped on the serial monitor, and the starting state follows the switch position at power-up.',
+    description: 'A small intruder alarm for one room, built on an ESP32 and tested in Wokwi. Flip the switch ON to arm it. If the PIR sensor picks up movement, a two-tone buzzer goes off and keeps going until the switch is turned OFF. A red and a green LED show the current mode. It runs as a three-state machine (DISARMED, ARMED, ALARM) in a loop that never blocks, and every state change is logged to the serial monitor.',
     tags: ['C++', 'Arduino', 'Arduino core for ESP32', 'ESP32 DevKitC V4', 'Wokwi', 'Finite State Machine', 'PIR Motion Sensor', 'Slide Switch (INPUT_PULLUP)', 'Piezo Buzzer', 'tone() / PWM', 'LEDs', 'GPIO', 'Non-Blocking millis() Timing', 'Serial Monitor', 'Embedded Systems'],
     githubUrl: 'https://github.com/oscaroguledo/esp32-pir-intruder-alarm',
   },
