@@ -9,6 +9,12 @@ interface Project {
 }
 const projectDefinitions: Project[] = [
   {
+    name: 'esp32-freertos-intruder-alarm',
+    description: 'The intruder alarm rebuilt on FreeRTOS, tested in Wokwi. A PIR sensor and an HC-SR04 ultrasonic sensor watch the room, with interrupt-driven inputs feeding six tasks at set priorities through queues, a mutex and event groups. A supervisor task watches each task and the sensors, drops into a FAULT state when something stalls or unplugs, and recovers on its own. The firmware measures its own latencies, drives a siren relay, and the state machine has 37 host unit tests.',
+    tags: ['C++', 'C++17', 'FreeRTOS', 'Arduino core for ESP32', 'ESP32 DevKitC V4', 'Wokwi', 'Finite State Machine', 'Interrupts (ISR)', 'Task Priorities', 'Queues', 'Mutex', 'Event Groups', 'Task Supervision', 'Fault Recovery', 'PIR Motion Sensor', 'HC-SR04 Ultrasonic Sensor', 'Relay', 'PWM', 'GPIO', 'Latency Measurement', 'Serial Console', 'Host Unit Tests', 'Embedded Systems'],
+    githubUrl: 'https://github.com/oscaroguledo/esp32-freertos-intruder-alarm',
+  },
+  {
     name: 'esp32-pir-intruder-alarm',
     description: 'A small intruder alarm for one room, built on an ESP32 and tested in Wokwi. Flip the switch ON to arm it. If the PIR sensor picks up movement, a two-tone buzzer goes off and keeps going until the switch is turned OFF. A red and a green LED show the current mode. It runs as a three-state machine (DISARMED, ARMED, ALARM) in a loop that never blocks, and every state change is logged to the serial monitor.',
     tags: ['C++', 'Arduino', 'Arduino core for ESP32', 'ESP32 DevKitC V4', 'Wokwi', 'Finite State Machine', 'PIR Motion Sensor', 'Slide Switch (INPUT_PULLUP)', 'Piezo Buzzer', 'tone() / PWM', 'LEDs', 'GPIO', 'Non-Blocking millis() Timing', 'Serial Monitor', 'Embedded Systems'],
@@ -156,6 +162,7 @@ const projectDefinitions: Project[] = [
 
 // Keep the newest projects first in the portfolio.
 const projectOrder = [
+  'esp32-freertos-intruder-alarm',
   'esp32-pir-intruder-alarm',
   'W Play',
   'Necrolink',

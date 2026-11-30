@@ -143,6 +143,7 @@ Projects are displayed newest first in the website. The current selection includ
 
 | Project | Focus | Repository |
 | --- | --- | --- |
+| ESP32 FreeRTOS Intruder Alarm | FreeRTOS alarm on ESP32 with PIR and ultrasonic sensors, six tasks, supervisor with fault recovery, host unit tests, simulated in Wokwi | [esp32-freertos-intruder-alarm](https://github.com/oscaroguledo/esp32-freertos-intruder-alarm) |
 | ESP32 PIR Intruder Alarm | C++/Arduino state-machine alarm on ESP32 with PIR, buzzer and LEDs, simulated in Wokwi | [esp32-pir-intruder-alarm](https://github.com/oscaroguledo/esp32-pir-intruder-alarm) |
 | W Play | React Native music player with on-device genre detection | [wplay](https://github.com/oscaroguledo/wplay) |
 | Necrolink | AI-assisted dead-link detection and recovery | [Necrolink](https://github.com/oscaroguledo/Necrolink) |
