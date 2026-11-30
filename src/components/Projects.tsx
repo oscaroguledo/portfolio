@@ -9,6 +9,12 @@ interface Project {
 }
 const projectDefinitions: Project[] = [
   {
+    name: 'esp32-pir-intruder-alarm',
+    description: 'An ESP32 intruder alarm simulated in Wokwi, wiring a PIR motion sensor, an arm/disarm slide switch, red and green status LEDs, and a piezo buzzer. A three-state machine (DISARMED, ARMED, ALARM) runs in a single non-blocking loop driven by millis(): the switch arms and disarms from any state, motion while armed latches the alarm, the red LED blinks at 4 Hz, and the buzzer plays a 900/1300 Hz two-tone siren that only retriggers tone() when the note changes. Every state transition is timestamped on the serial monitor, and the starting state follows the switch position at power-up.',
+    tags: ['C++', 'Arduino', 'ESP32', 'Wokwi', 'Embedded Systems', 'Finite State Machine', 'GPIO', 'PIR Motion Sensor', 'INPUT_PULLUP', 'Non-Blocking millis() Timing', 'tone() / PWM', 'Serial Monitor'],
+    githubUrl: 'https://github.com/oscaroguledo/esp32-pir-intruder-alarm',
+  },
+  {
     name: 'customer-churn-predictor',
     description: 'A scikit-learn notebook that predicts whether a subscription service user will cancel, trained on the Telco Customer Churn dataset pulled straight from its raw CSV URL. It walks through EDA and preprocessing (coercing TotalCharges to numeric, dropping the customer ID, encoding the binary target, one-hot encoding categoricals, and checking the ~26.5% class imbalance), a stratified train/test split with leakage-safe StandardScaler fitting, and baseline comparison of Logistic Regression, Decision Tree, and Random Forest. Models are judged on precision, recall, F1, and ROC-AUC rather than accuracy, with ROC curves, confusion matrices, and coefficient/feature-importance charts surfacing the top churn drivers (month-to-month contracts, fiber-optic internet, electronic-check payment) and retention drivers (long tenure, two-year contracts).',
     tags: ['Python 3', 'Jupyter Notebook', 'pandas', 'NumPy', 'scikit-learn', 'Logistic Regression', 'Decision Tree', 'Random Forest', 'StandardScaler', 'One-Hot Encoding', 'Stratified Train/Test Split', 'ROC-AUC', 'Classification Report', 'Confusion Matrix', 'Feature Importance', 'matplotlib', 'seaborn', 'joblib', 'Telco Customer Churn Dataset', 'pip', 'venv', 'pytest'],
@@ -150,6 +156,7 @@ const projectDefinitions: Project[] = [
 
 // Keep the newest projects first in the portfolio.
 const projectOrder = [
+  'esp32-pir-intruder-alarm',
   'W Play',
   'Necrolink',
   'customer-churn-predictor',

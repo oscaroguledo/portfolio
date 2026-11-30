@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 const techCategories = [
 {
   title: 'Languages',
-  skills: ['Python', 'JavaScript', 'TypeScript', 'Java', 'Kotlin', 'C#', 'C', 'R', 'SQL', 'PL/pgSQL', 'Lua', 'x86-64 Assembly']
+  skills: ['Python', 'JavaScript', 'TypeScript', 'Java', 'Kotlin', 'C#', 'C', 'C++', 'R', 'SQL', 'PL/pgSQL', 'Lua', 'x86-64 Assembly']
 },
 {
   title: 'Frontend',
@@ -52,6 +52,10 @@ const techCategories = [
 {
   title: 'ML Techniques',
   skills: ['Logistic Regression', 'Decision Trees', 'Random Forests', 'Bagging', 'Cost-Complexity Pruning', 'Cross-Validation', 'Hyperparameter Tuning', 'ROC-AUC', 'RMSE', 'Feature Importance']
+},
+{
+  title: 'Embedded & IoT',
+  skills: ['ESP32', 'Arduino', 'Wokwi', 'GPIO', 'PWM', 'PIR Sensors', 'Finite State Machines', 'Serial Debugging']
 },
 {
   title: 'Desktop & GUI',
