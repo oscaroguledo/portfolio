@@ -55,7 +55,7 @@ const techCategories = [
 },
 {
   title: 'Embedded & IoT',
-  skills: ['ESP32', 'Arduino', 'Wokwi', 'GPIO', 'PWM', 'PIR Sensors', 'Finite State Machines', 'Serial Debugging']
+  skills: ['ESP32', 'Arduino', 'Arduino core for ESP32', 'Wokwi', 'GPIO', 'PWM', 'PIR Sensors', 'Piezo Buzzers', 'Finite State Machines', 'Non-Blocking Timing', 'Serial Debugging']
 },
 {
   title: 'Desktop & GUI',
