@@ -10,7 +10,7 @@ interface Project {
 const projectDefinitions: Project[] = [
   {
     name: 'esp32-freertos-intruder-alarm',
-    description: 'The intruder alarm rebuilt on FreeRTOS, tested in Wokwi. A PIR sensor and an HC-SR04 ultrasonic sensor watch the room, with interrupt-driven inputs feeding six tasks at set priorities through queues, a mutex and event groups. A supervisor task watches each task and the sensors, drops into a FAULT state when something stalls or unplugs, and recovers on its own. The firmware measures its own latencies, drives a siren relay, and the state machine has 37 host unit tests.',
+    description: 'The intruder alarm rebuilt on FreeRTOS, tested in Wokwi. A PIR sensor and an HC-SR04 ultrasonic sensor watch the room, with interrupt-driven inputs feeding six tasks at set priorities through queues, a mutex and event groups. A supervisor task watches each task and the sensors, drops into a FAULT state when something stalls or unplugs, and recovers on its own. The firmware measures its own latencies, drives a siren relay, and the state machine has 37 host unit tests. All 25 planned Wokwi test cases (normal, boundary, timing, injected fault and stress) pass.',
     tags: ['C++', 'C++17', 'FreeRTOS', 'Arduino core for ESP32', 'ESP32 DevKitC V4', 'Wokwi', 'Finite State Machine', 'Interrupts (ISR)', 'Task Priorities', 'Queues', 'Mutex', 'Event Groups', 'Task Supervision', 'Fault Recovery', 'PIR Motion Sensor', 'HC-SR04 Ultrasonic Sensor', 'Relay', 'PWM', 'GPIO', 'Latency Measurement', 'Serial Console', 'Host Unit Tests', 'Embedded Systems'],
     githubUrl: 'https://github.com/oscaroguledo/esp32-freertos-intruder-alarm',
   },
@@ -118,8 +118,8 @@ const projectDefinitions: Project[] = [
   },
   {
     name: 'Necrolink',
-    description: 'An AI-powered link checker that detects and resurrects dead and "zombie" links from documents using the Internet Archive\'s Wayback Machine. Accepts PDF, Markdown, and web pages, classifies links into ghosts (404), lost souls (unrecoverable), zombies (content-drifted), and living. Replaces broken links with archived snapshots and flags zombie links with AI-detected drift explanations. Built with Next.js, features property-based testing with fast-check and custom MCP server integration.',
-    tags: ['Next.js 14', 'React', 'TypeScript', 'Node.js', 'PDF', 'Markdown', 'Kiro API', 'Internet Archive Wayback Machine', 'fast-check', 'Property-Based Testing', 'Vitest', 'MCP Server', 'AWS', 'Vercel'],
+    description: 'A link checker for documents, built for the Kiroween 2026 hackathon and live on Vercel. Drop in a PDF, Markdown file or web page and every link is sorted into ghosts (dead), lost souls (dead with no archive copy), zombies (still loading but no longer showing what was cited) and living. Dead links are swapped for the Wayback Machine capture closest to the citation date, and zombies are caught by comparing archived and current text, with no AI API needed. Results stream in live, and the export changes only the links you tick. Fetches are SSRF-protected and Internet Archive requests are paced. 576 tests, including property-based tests with fast-check, plus a custom MCP server for the Wayback tools.',
+    tags: ['Next.js 16', 'React 19', 'TypeScript', 'Node.js', 'Tailwind CSS 4', 'Framer Motion', 'three.js', 'pdf.js', 'Readability', 'cheerio', 'unified / remark', 'fflate', 'Internet Archive Wayback Machine', 'CDX API', 'SSRF Protection', 'Rate Limiting', 'Vitest', 'fast-check', 'Property-Based Testing', 'Testing Library', 'MCP Server', 'Kiro IDE', 'Vercel'],
     githubUrl: 'https://github.com/oscaroguledo/Necrolink',
   },
   {

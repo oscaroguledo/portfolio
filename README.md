@@ -143,10 +143,10 @@ Projects are displayed newest first in the website. The current selection includ
 
 | Project | Focus | Repository |
 | --- | --- | --- |
-| ESP32 FreeRTOS Intruder Alarm | FreeRTOS alarm on ESP32 with PIR and ultrasonic sensors, six tasks, supervisor with fault recovery, host unit tests, simulated in Wokwi | [esp32-freertos-intruder-alarm](https://github.com/oscaroguledo/esp32-freertos-intruder-alarm) |
+| ESP32 FreeRTOS Intruder Alarm | FreeRTOS alarm on ESP32 with PIR and ultrasonic sensors, six tasks, supervisor with fault recovery, 37 host unit tests and 25 passing Wokwi tests | [esp32-freertos-intruder-alarm](https://github.com/oscaroguledo/esp32-freertos-intruder-alarm) |
 | ESP32 PIR Intruder Alarm | C++/Arduino state-machine alarm on ESP32 with PIR, buzzer and LEDs, simulated in Wokwi | [esp32-pir-intruder-alarm](https://github.com/oscaroguledo/esp32-pir-intruder-alarm) |
 | W Play | React Native music player with on-device genre detection | [wplay](https://github.com/oscaroguledo/wplay) |
-| Necrolink | AI-assisted dead-link detection and recovery | [Necrolink](https://github.com/oscaroguledo/Necrolink) |
+| Necrolink | Dead and zombie link finder that restores links from the Wayback Machine, live on Vercel | [Necrolink](https://github.com/oscaroguledo/Necrolink) |
 | Customer Churn Predictor | Classification, model evaluation, and churn analysis | [Customer-Churn-Predictor](https://github.com/oscaroguledo/Customer-Churn-Predictor) |
 | Movie Reservation System 2 | Spring Boot services, Kafka, PostgreSQL, and Redis | [Movie-Reservation-System-2](https://github.com/oscaroguledo/Movie-Reservation-System-2) |
 | Cabine de Français | Speech-driven French learning PWA | [cabine-de-francais](https://github.com/oscaroguledo/cabine-de-francais) |
